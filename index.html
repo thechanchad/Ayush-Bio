@@ -4,728 +4,1029 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ayush Chanchad - Biodata</title>
-    <!-- <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet"> -->
-     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <meta name="description" content="Biodata of Ayush Chanchad - IT Project Manager, Ahmedabad.">
+    <meta property="og:title" content="Ayush Chanchad - Biodata">
+    <meta property="og:description" content="IT Project Manager · B.Tech Computer Engineering (AIT, GTU) · Ahmedabad, Gujarat">
+    <meta property="og:image" content="https://raw.githubusercontent.com/thechanchad/Ayush-Bio/refs/heads/main/Gallery%201.PNG">
+    <meta name="theme-color" content="#14213a">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add('js');</script>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
-            --primary: #1a2332;
-            --accent: #c9a961;
-            --light: #f5f1e8;
-            --text: #2d2d2d;
-            --shadow: rgba(26, 35, 50, 0.15);
+            --navy: #14213a;
+            --navy-2: #1e2f50;
+            --gold: #c9a961;
+            --gold-light: #e6d3a3;
+            --gold-dark: #a8873f;
+            --ivory: #faf6ee;
+            --cream: #f2e9d8;
+            --text: #2b2f38;
+            --muted: #6b6f78;
+            --card: #ffffff;
+            --shadow-sm: 0 4px 14px rgba(20, 33, 58, 0.08);
+            --shadow: 0 18px 50px rgba(20, 33, 58, 0.12);
+            --radius: 20px;
+            --serif: 'Playfair Display', Georgia, serif;
+            --script: 'Cormorant Garamond', Georgia, serif;
+            --sans: 'Jost', 'Segoe UI', system-ui, sans-serif;
         }
+
+        html { scroll-behavior: smooth; }
 
         body {
-            font-family: 'Cormorant Garamond', serif;
-            background: linear-gradient(135deg, #f5f1e8 0%, #e8dcc8 100%);
+            font-family: var(--sans);
+            font-weight: 400;
             color: var(--text);
-            line-height: 1.8;
-            min-height: 100vh;
+            background: var(--ivory);
+            line-height: 1.65;
             overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
         }
 
-        .decorative-bg {
+        /* Faint ornamental pattern behind the whole page */
+        body::before {
+            content: '';
             position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: 0;
-            opacity: 0.03;
-            background-image: 
-                repeating-linear-gradient(45deg, transparent, transparent 10px, var(--primary) 10px, var(--primary) 11px),
-                repeating-linear-gradient(-45deg, transparent, transparent 10px, var(--primary) 10px, var(--primary) 11px);
-            pointer-events: none;
+            inset: 0;
+            z-index: -1;
+            background:
+                radial-gradient(circle at 20% 10%, rgba(201, 169, 97, 0.10), transparent 40%),
+                radial-gradient(circle at 85% 60%, rgba(30, 47, 80, 0.06), transparent 45%),
+                radial-gradient(rgba(201, 169, 97, 0.18) 1px, transparent 1.5px) 0 0 / 26px 26px,
+                var(--ivory);
         }
 
-        .container {
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 60px 40px;
-            position: relative;
-            z-index: 1;
-        }
+        img { max-width: 100%; display: block; }
+        a { color: inherit; }
 
-        header {
-            text-align: center;
-            margin-bottom: 80px;
-            animation: fadeInDown 1s ease-out;
-        }
+        .wrap { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
 
-        h1 {
-            font-family: 'Playfair Display', serif;
-            font-size: 5rem;
-            font-weight: 900;
-            color: var(--primary);
-            letter-spacing: -2px;
-            margin-bottom: 10px;
+        /* ---------- Top navigation ---------- */
+        .nav {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 50;
+            transition: background 0.35s ease, box-shadow 0.35s ease, padding 0.35s ease;
+            padding: 22px 0;
+        }
+        .nav.scrolled {
+            background: rgba(250, 246, 238, 0.88);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: 0 1px 0 rgba(201, 169, 97, 0.3);
+            padding: 12px 0;
+        }
+        .nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+        .brand {
+            font-family: var(--serif);
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: var(--navy);
+            text-decoration: none;
+            letter-spacing: 0.5px;
+        }
+        .brand span { color: var(--gold); }
+        .nav-links { display: flex; gap: 28px; list-style: none; }
+        .nav-links a {
+            text-decoration: none;
+            font-size: 0.82rem;
             text-transform: uppercase;
-        }
-
-        .subtitle {
-            font-size: 1.5rem;
-            color: var(--accent);
-            font-weight: 600;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-        }
-
-        .main-grid {
-            display: grid;
-            grid-template-columns: 400px 1fr;
-            gap: 60px;
-            margin-bottom: 60px;
-        }
-
-        .profile-section {
-            position: sticky;
-            top: 40px;
-            height: fit-content;
-            animation: fadeInLeft 1s ease-out 0.3s both;
-        }
-
-        .profile-card {
-            background: white;
-            border-radius: 20px;
-            padding: 40px;
-            box-shadow: 0 20px 60px var(--shadow);
-            border: 1px solid rgba(201, 169, 97, 0.2);
+            letter-spacing: 2px;
+            color: var(--navy);
             position: relative;
-            overflow: hidden;
+            padding: 4px 0;
         }
-
-        .profile-card::before {
+        .nav-links a::after {
             content: '';
             position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 4px;
-            background: linear-gradient(90deg, var(--accent), var(--primary));
+            left: 0; bottom: 0;
+            width: 0; height: 1.5px;
+            background: var(--gold);
+            transition: width 0.3s ease;
         }
+        .nav-links a:hover::after { width: 100%; }
 
-        .profile-image-container {
-            width: 100%;
-            aspect-ratio: 3/4;
-            border-radius: 15px;
-            overflow: hidden;
-            margin-bottom: 30px;
+        /* ---------- Hero ---------- */
+        .hero {
             position: relative;
-            background: linear-gradient(135deg, var(--primary), var(--accent));
-            box-shadow: 0 10px 30px var(--shadow);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 120px 0 80px;
+        }
+        .hero .wrap {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 70px;
+            align-items: center;
+        }
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 14px;
+            font-size: 0.8rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--gold-dark);
+            font-weight: 500;
+            margin-bottom: 22px;
+        }
+        .eyebrow::before { content: ''; width: 46px; height: 1.5px; background: var(--gold); }
+
+        .hero h1 {
+            font-family: var(--serif);
+            font-weight: 800;
+            font-size: clamp(3rem, 7vw, 5.6rem);
+            line-height: 1.02;
+            color: var(--navy);
+            letter-spacing: -1px;
+        }
+        .hero h1 em {
+            display: block;
+            font-style: italic;
+            font-weight: 500;
+            color: var(--gold);
+        }
+        .tagline {
+            font-family: var(--script);
+            font-style: italic;
+            font-size: 1.6rem;
+            color: var(--navy-2);
+            margin: 22px 0 34px;
+            max-width: 520px;
         }
 
-        .profile-image {
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0;
+            border-top: 1px solid rgba(201, 169, 97, 0.45);
+            border-bottom: 1px solid rgba(201, 169, 97, 0.45);
+            margin-bottom: 38px;
+        }
+        .stat { padding: 18px 10px; text-align: center; }
+        .stat + .stat { border-left: 1px solid rgba(201, 169, 97, 0.3); }
+        .stat-value {
+            font-family: var(--serif);
+            font-size: 1.55rem;
+            font-weight: 700;
+            color: var(--navy);
+            line-height: 1.2;
+        }
+        .stat-label {
+            font-size: 0.72rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--muted);
+            margin-top: 4px;
+        }
+
+        .actions { display: flex; flex-wrap: wrap; gap: 14px; }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 28px;
+            border-radius: 50px;
+            font-family: var(--sans);
+            font-weight: 500;
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease, color 0.25s ease;
+        }
+        .btn svg { width: 18px; height: 18px; flex-shrink: 0; }
+        .btn:hover { transform: translateY(-2px); }
+        .btn-primary {
+            background: linear-gradient(135deg, var(--navy), var(--navy-2));
+            color: #fff;
+            box-shadow: 0 10px 28px rgba(20, 33, 58, 0.3);
+        }
+        .btn-primary:hover { box-shadow: 0 14px 34px rgba(20, 33, 58, 0.4); }
+        .btn-whatsapp {
+            background: #25D366;
+            color: #fff;
+            box-shadow: 0 10px 28px rgba(37, 211, 102, 0.3);
+        }
+        .btn-outline {
+            background: transparent;
+            color: var(--navy);
+            border: 1.5px solid var(--gold);
+        }
+        .btn-outline:hover { background: var(--gold); color: #fff; }
+
+        /* Arched portrait, like a traditional jharokha window */
+        .portrait {
+            position: relative;
+            justify-self: center;
+            width: min(100%, 420px);
+        }
+        .portrait::before {
+            content: '';
+            position: absolute;
+            inset: -16px;
+            border: 1.5px solid var(--gold);
+            border-radius: 240px 240px 24px 24px;
+            transform: translate(18px, 18px);
+            z-index: -1;
+        }
+        .portrait-frame {
+            aspect-ratio: 4 / 5.4;
+            border-radius: 220px 220px 20px 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            background: var(--cream);
+            cursor: zoom-in;
+        }
+        .portrait-frame img {
             width: 100%;
             height: 100%;
             object-fit: cover;
-            transition: transform 0.5s ease;
+            object-position: center 18%;
+            transition: transform 0.8s ease;
         }
-
-        .profile-image-container:hover .profile-image {
-            transform: scale(1.05);
-        }
-
-        .placeholder-profile {
-            width: 100%;
-            height: 100%;
+        .portrait-frame:hover img { transform: scale(1.04); }
+        .portrait-badge {
+            position: absolute;
+            left: -28px;
+            bottom: 50px;
+            background: #fff;
+            border-radius: 16px;
+            padding: 14px 20px;
+            box-shadow: var(--shadow);
             display: flex;
             align-items: center;
-            justify-content: center;
-            font-size: 6rem;
-            color: white;
-            font-weight: 700;
+            gap: 12px;
         }
-
-        .info-item {
-            margin-bottom: 20px;
-            padding-bottom: 15px;
-            border-bottom: 1px solid rgba(201, 169, 97, 0.2);
+        .portrait-badge .dot {
+            width: 42px; height: 42px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--gold-light), var(--gold));
+            display: grid;
+            place-items: center;
+            color: var(--navy);
         }
+        .portrait-badge .dot svg { width: 20px; height: 20px; }
+        .portrait-badge b { display: block; font-family: var(--serif); color: var(--navy); font-size: 1rem; line-height: 1.2; }
+        .portrait-badge small { color: var(--muted); font-size: 0.78rem; letter-spacing: 1px; }
 
-        .info-item:last-child {
-            border-bottom: none;
-        }
-
-        .info-label {
-            font-size: 0.85rem;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            color: var(--accent);
-            font-weight: 600;
-            margin-bottom: 5px;
-        }
-
-        .info-value {
-            font-size: 1.1rem;
-            color: var(--primary);
-            font-weight: 400;
-        }
-
-        .call-button {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            background: linear-gradient(135deg, #25D366, #128C7E);
-            color: white;
-            padding: 12px 24px;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 1rem;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
-            margin-top: 10px;
-        }
-
-        .call-button:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
-        }
-
-        .call-button::before {
-            content: '📞';
-            font-size: 1.2rem;
-        }
-
-        .content-section {
-            animation: fadeInRight 1s ease-out 0.5s both;
-        }
-
-        .section {
-            background: white;
+        .scroll-cue {
+            position: absolute;
+            left: 50%;
+            bottom: 26px;
+            transform: translateX(-50%);
+            width: 26px; height: 42px;
+            border: 1.5px solid var(--gold);
             border-radius: 20px;
-            padding: 50px;
-            margin-bottom: 40px;
-            box-shadow: 0 10px 40px var(--shadow);
-            border-left: 4px solid var(--accent);
-            transition: transform 0.3s ease;
         }
-
-        .section:hover {
-            transform: translateX(5px);
-        }
-
-        .section-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 2.5rem;
-            color: var(--primary);
-            margin-bottom: 30px;
-            position: relative;
-            display: inline-block;
-        }
-
-        .section-title::after {
+        .scroll-cue::after {
             content: '';
             position: absolute;
-            bottom: -10px;
-            left: 0;
-            width: 60%;
-            height: 3px;
-            background: var(--accent);
+            left: 50%; top: 8px;
+            width: 4px; height: 8px;
+            margin-left: -2px;
+            border-radius: 2px;
+            background: var(--gold);
+            animation: cue 1.8s ease-in-out infinite;
         }
+        @keyframes cue { 0% { opacity: 0; transform: translateY(0); } 40% { opacity: 1; } 100% { opacity: 0; transform: translateY(14px); } }
 
-        .detail-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 25px;
-            margin-top: 30px;
-        }
-
-        .detail-item {
-            padding: 20px;
-            background: var(--light);
-            border-radius: 12px;
-            border-left: 3px solid var(--accent);
-        }
-
-        .gallery-button {
-            background: linear-gradient(135deg, var(--primary), var(--accent));
-            color: white;
-            border: none;
-            padding: 18px 40px;
-            font-size: 1.2rem;
-            border-radius: 50px;
-            cursor: pointer;
-            font-weight: 600;
-            letter-spacing: 1px;
-            box-shadow: 0 8px 25px var(--shadow);
-            transition: all 0.3s ease;
-            font-family: 'Cormorant Garamond', serif;
+        /* ---------- Sections ---------- */
+        section.block { padding: 90px 0; }
+        .section-head { text-align: center; margin-bottom: 54px; }
+        .section-head .kicker {
+            font-size: 0.78rem;
+            letter-spacing: 4px;
             text-transform: uppercase;
-            margin-top: 20px;
+            color: var(--gold-dark);
+            font-weight: 500;
         }
-
-        .gallery-button:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 12px 35px var(--shadow);
+        .section-head h2 {
+            font-family: var(--serif);
+            font-size: clamp(2.1rem, 4.5vw, 3rem);
+            color: var(--navy);
+            font-weight: 700;
+            margin-top: 6px;
         }
-
-        /* Modal Styles */
-        .modal {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.95);
-            z-index: 1000;
-            opacity: 0;
-            transition: opacity 0.3s ease;
-        }
-
-        .modal.active {
+        .ornament {
             display: flex;
             align-items: center;
             justify-content: center;
-            opacity: 1;
+            gap: 12px;
+            margin-top: 14px;
+            color: var(--gold);
         }
-
-        .modal-content {
-            position: relative;
-            max-width: 90%;
-            max-height: 90%;
-            padding: 40px;
-            animation: zoomIn 0.4s ease;
-        }
-
-        .close-modal {
-            position: absolute;
-            top: 20px;
-            right: 20px;
-            font-size: 3rem;
-            color: white;
-            cursor: pointer;
-            background: rgba(255, 255, 255, 0.1);
+        .ornament::before, .ornament::after {
+            content: '';
             width: 60px;
-            height: 60px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: all 0.3s ease;
-            z-index: 10;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--gold));
         }
+        .ornament::after { transform: scaleX(-1); }
+        .ornament svg { width: 16px; height: 16px; }
 
-        .close-modal:hover {
-            background: var(--accent);
-            transform: rotate(90deg);
-        }
-
-        .gallery-grid {
+        .grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-            padding: 40px;
-            max-width: 1600px;
-            max-height: 80vh;
-            overflow-y: auto;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
         }
 
-        .gallery-item {
-    border-radius: 15px;
-    overflow: hidden;
-    position: relative;
-    background: #000;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-    cursor: pointer;
-    transition: transform 0.3s ease;
-    min-height: 260px;
-}
+        .card {
+            background: var(--card);
+            border-radius: var(--radius);
+            padding: 28px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid rgba(201, 169, 97, 0.2);
+            position: relative;
+            transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+            border-color: rgba(201, 169, 97, 0.55);
+        }
+        .card-icon {
+            width: 48px; height: 48px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, #fbf4e3, #f0e2bf);
+            color: var(--gold-dark);
+            display: grid;
+            place-items: center;
+            margin-bottom: 18px;
+        }
+        .card-icon svg { width: 22px; height: 22px; }
+        .label {
+            font-size: 0.74rem;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            color: var(--gold-dark);
+            font-weight: 500;
+            margin-bottom: 4px;
+        }
+        .value {
+            font-family: var(--serif);
+            font-size: 1.28rem;
+            font-weight: 600;
+            color: var(--navy);
+            line-height: 1.35;
+        }
+        .note { color: var(--muted); font-size: 0.95rem; margin-top: 6px; }
 
-.gallery-item:hover {
-    transform: scale(1.03);
-}
-
-        .gallery-item img {
-            width: 100%;
-            height: 100%;
-            object-fit: Cover;
-            object-position: center;
-            background: block;
+        /* Career highlight */
+        .career {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 34px;
+            align-items: center;
+            background: linear-gradient(135deg, var(--navy), var(--navy-2));
+            color: #fff;
+            border-radius: 28px;
+            padding: 50px 56px;
+            box-shadow: 0 30px 70px rgba(20, 33, 58, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        .career::after {
+            content: '';
+            position: absolute;
+            right: -80px; top: -80px;
+            width: 300px; height: 300px;
+            border-radius: 50%;
+            border: 1px solid rgba(201, 169, 97, 0.35);
+            box-shadow: 0 0 0 40px rgba(201, 169, 97, 0.05), 0 0 0 80px rgba(201, 169, 97, 0.04);
+        }
+        .career-icon {
+            width: 92px; height: 92px;
+            border-radius: 24px;
+            background: rgba(201, 169, 97, 0.15);
+            border: 1px solid rgba(201, 169, 97, 0.5);
+            display: grid;
+            place-items: center;
+            color: var(--gold);
+        }
+        .career-icon svg { width: 40px; height: 40px; }
+        .career .label { color: var(--gold-light); }
+        .career h3 {
+            font-family: var(--serif);
+            font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+            font-weight: 700;
+            line-height: 1.15;
+        }
+        .career p { color: rgba(255, 255, 255, 0.78); font-size: 1.05rem; margin-top: 8px; }
+        .pill-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+        .pill {
+            border: 1px solid rgba(201, 169, 97, 0.55);
+            color: var(--gold-light);
+            border-radius: 50px;
+            padding: 6px 16px;
+            font-size: 0.82rem;
+            letter-spacing: 1px;
         }
 
-        .gallery-placeholder {
+        /* Family cards */
+        .person { display: flex; flex-direction: column; }
+        .avatar {
+            width: 58px; height: 58px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--navy), var(--navy-2));
+            color: var(--gold-light);
+            font-family: var(--serif);
+            font-size: 1.25rem;
+            font-weight: 700;
+            display: grid;
+            place-items: center;
+            margin-bottom: 16px;
+            box-shadow: 0 0 0 4px #fff, 0 0 0 5.5px var(--gold);
+        }
+        .person .btn {
+            margin-top: auto;
+            align-self: flex-start;
+            padding: 10px 20px;
+            font-size: 0.85rem;
+        }
+        .person .note { margin-bottom: 18px; }
+        .grid-2 { grid-template-columns: repeat(2, 1fr); max-width: 860px; margin: 0 auto; }
+
+        .subhead {
+            text-align: center;
+            font-family: var(--script);
+            font-style: italic;
+            font-size: 1.6rem;
+            color: var(--navy-2);
+            margin: 56px 0 24px;
+        }
+
+        /* Gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+            align-items: start;
+        }
+        .photo {
+            position: relative;
+            aspect-ratio: 3 / 4;
+            border-radius: 22px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            cursor: zoom-in;
+            background: var(--cream);
+        }
+        .gallery .photo:nth-child(2) { margin-top: 60px; }
+        .photo img {
             width: 100%;
             height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s ease;
+        }
+        .photo::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(20, 33, 58, 0.55), transparent 40%);
+            opacity: 0.6;
+            transition: opacity 0.4s ease;
+        }
+        .photo:hover img { transform: scale(1.06); }
+        .photo:hover::after { opacity: 1; }
+        .photo figcaption {
+            position: absolute;
+            left: 22px; bottom: 18px;
+            z-index: 1;
+            color: #fff;
+            font-family: var(--script);
+            font-style: italic;
+            font-size: 1.3rem;
+        }
+
+        /* Address */
+        .address {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            max-width: 980px;
+            margin: 0 auto;
+        }
+        .address .value { font-size: 1.2rem; font-weight: 500; }
+        .address .btn { margin-top: 20px; }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 60px 0 50px;
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+        footer .sign {
+            font-family: var(--script);
+            font-style: italic;
+            font-size: 1.8rem;
+            color: var(--navy);
+            margin-bottom: 6px;
+        }
+
+        /* Floating contact bar (phones only) */
+        .quick-bar { display: none; }
+
+        /* ---------- Lightbox ---------- */
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            z-index: 100;
+            background: rgba(10, 16, 30, 0.95);
             display: flex;
             align-items: center;
             justify-content: center;
-            flex-direction: column;
-            color: white;
-            font-size: 1.5rem;
-            text-align: center;
-            padding: 20px;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+        }
+        .lightbox.open { opacity: 1; visibility: visible; }
+        .lightbox img {
+            max-width: 90vw;
+            max-height: 86vh;
+            border-radius: 14px;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+            transform: scale(0.96);
+            transition: transform 0.35s ease;
+        }
+        .lightbox.open img { transform: scale(1); }
+        .lb-btn {
+            position: absolute;
+            width: 54px; height: 54px;
+            border-radius: 50%;
+            border: 1px solid rgba(201, 169, 97, 0.5);
+            background: rgba(255, 255, 255, 0.06);
+            color: #fff;
+            display: grid;
+            place-items: center;
+            cursor: pointer;
+            transition: background 0.25s ease;
+        }
+        .lb-btn:hover { background: var(--gold); }
+        .lb-btn svg { width: 22px; height: 22px; }
+        .lb-close { top: 22px; right: 22px; }
+        .lb-prev { left: 22px; top: 50%; transform: translateY(-50%); }
+        .lb-next { right: 22px; top: 50%; transform: translateY(-50%); }
+        .lb-count {
+            position: absolute;
+            bottom: 22px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: var(--gold-light);
+            letter-spacing: 3px;
+            font-size: 0.85rem;
         }
 
-        .gallery-placeholder-icon {
-            font-size: 4rem;
-            margin-bottom: 15px;
+        /* ---------- Reveal on scroll ---------- */
+        .js .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.9s ease, transform 0.9s ease;
         }
-.profile-image,
-.gallery-item img {
-    cursor: zoom-in;
-}
-        /* Animations */
-        @keyframes fadeInDown {
-            from {
-                opacity: 0;
-                transform: translateY(-30px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
+        .js .reveal.in { opacity: 1; transform: none; }
+        .js .reveal.d1 { transition-delay: 0.1s; }
+        .js .reveal.d2 { transition-delay: 0.2s; }
+        .js .reveal.d3 { transition-delay: 0.3s; }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+            .js .reveal { opacity: 1; transform: none; }
         }
 
-        @keyframes fadeInLeft {
-            from {
-                opacity: 0;
-                transform: translateX(-30px);
-            }
-            to {
-                opacity: 1;
-                transform: translateX(0);
-            }
+        /* ---------- Responsive ---------- */
+        @media (max-width: 980px) {
+            .hero .wrap { grid-template-columns: 1fr; gap: 50px; text-align: center; }
+            .hero-text { order: 2; }
+            .portrait { order: 1; width: min(78%, 360px); }
+            .eyebrow { justify-content: center; }
+            .tagline { margin-left: auto; margin-right: auto; }
+            .actions { justify-content: center; }
+            .grid { grid-template-columns: repeat(2, 1fr); }
+            .nav-links { display: none; }
+            .scroll-cue { display: none; }
         }
 
-        @keyframes fadeInRight {
-            from {
-                opacity: 0;
-                transform: translateX(30px);
+        @media (max-width: 640px) {
+            .wrap { padding: 0 18px; }
+            .hero { padding: 96px 0 50px; min-height: auto; }
+            .portrait-badge { left: -10px; bottom: 26px; padding: 10px 14px; }
+            .portrait-badge .dot { width: 34px; height: 34px; }
+            .tagline { font-size: 1.35rem; }
+            .stats { grid-template-columns: repeat(2, 1fr); }
+            .stat:nth-child(3) { border-left: none; }
+            .stat:nth-child(n+3) { border-top: 1px solid rgba(201, 169, 97, 0.3); }
+            .hero .actions { display: none; } /* the floating bar takes over */
+            section.block { padding: 64px 0; }
+            .section-head { margin-bottom: 38px; }
+            .grid, .grid-2, .address { grid-template-columns: 1fr; }
+            .grid-info { grid-template-columns: 1fr 1fr; gap: 14px; }
+            .grid-info .card { padding: 18px; }
+            .grid-info .value { font-size: 1.08rem; }
+            .grid-info .card-icon { width: 40px; height: 40px; margin-bottom: 12px; }
+            .card { padding: 22px; }
+            .career { grid-template-columns: 1fr; padding: 36px 26px; gap: 20px; text-align: left; }
+            .career-icon { width: 66px; height: 66px; border-radius: 18px; }
+            .gallery { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+            .gallery .photo:nth-child(2) { margin-top: 0; }
+            .gallery .photo:nth-child(3) { grid-column: 1 / -1; aspect-ratio: 4 / 3.4; }
+            .photo { border-radius: 16px; }
+            .lb-prev, .lb-next { top: auto; bottom: 14px; transform: none; width: 46px; height: 46px; }
+            .lb-count { bottom: 28px; }
+
+            .quick-bar {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 10px;
+                position: fixed;
+                left: 12px; right: 12px; bottom: 12px;
+                z-index: 60;
+                padding: 8px;
+                border-radius: 50px;
+                background: rgba(255, 255, 255, 0.92);
+                backdrop-filter: blur(10px);
+                -webkit-backdrop-filter: blur(10px);
+                box-shadow: 0 10px 30px rgba(20, 33, 58, 0.2);
             }
-            to {
-                opacity: 1;
-                transform: translateX(0);
-            }
+            .quick-bar .btn { justify-content: center; padding: 13px 10px; }
+            footer { padding-bottom: 110px; }
         }
 
-        @keyframes zoomIn {
-            from {
-                transform: scale(0.8);
-                opacity: 0;
-            }
-            to {
-                transform: scale(1);
-                opacity: 1;
-            }
+        /* ---------- Print / Save as PDF ---------- */
+        @media print {
+            body::before, .nav, .quick-bar, .scroll-cue, .actions, .person .btn, .address .btn, #gallery, .lightbox { display: none !important; }
+            .js .reveal { opacity: 1 !important; transform: none !important; }
+            .hero { min-height: auto; padding: 0 0 20px; }
+            section.block { padding: 24px 0; break-inside: avoid; }
+            .card, .career { box-shadow: none; break-inside: avoid; }
+            .career { background: #fff; color: var(--navy); border: 1px solid var(--gold); }
+            .career p { color: var(--muted); }
         }
-
-        /* Responsive */
-        @media (max-width: 1024px) {
-            .main-grid {
-                grid-template-columns: 1fr;
-                gap: 40px;
-            }
-
-            .profile-section {
-                position: relative;
-                top: 0;
-            }
-
-            h1 {
-                font-size: 3.5rem;
-            }
-
-            .section {
-                padding: 30px;
-            }
-        }
-
-        @media (max-width: 768px) {
-            h1 {
-                font-size: 2.5rem;
-            }
-
-            .subtitle {
-                font-size: 1.1rem;
-            }
-
-            .container {
-                padding: 30px 20px;
-            }
-
-            .gallery-grid {
-               display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 300px));
-    justify-content: center; /* center images */
-    gap: 30px;
-            }
-        }
-        #imageViewer .modal-content {
-    padding: 0;
-    width: 100%;
-    height: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-#viewerImage {
-    max-width: 100vw;
-    max-height: 100vh;
-    width: auto;
-    height: auto;
-    object-fit: contain;
-}
-
-/* Mobile-specific fix */
-@media (max-width: 768px) {
-    #viewerImage {
-        max-width: 100vw;
-        max-height: 100vh;
-    }
-}
-        
     </style>
 </head>
 <body>
-    <div class="decorative-bg"></div>
-    
-    <div class="container">
-        <header>
-            <h1>Ayush Chanchad</h1>
-            <p class="subtitle">IT Project Manager</p>
-        </header>
 
-        <div class="main-grid">
-            <!-- Profile Section -->
-            <div class="profile-section">
-                <div class="profile-card">
-                    <div class="profile-image-container">
-                        <!-- Replace this with actual image -->
-                        <!-- <div class="placeholder-profile">AC</div> -->
-                        <img src="https://raw.githubusercontent.com/thechanchad/Ayush-Bio/refs/heads/main/Gallery%201.PNG" alt="Ayush Chanchad" class="profile-image">
-                    </div>
+    <!-- Icon set (reused below with <use>) -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+            <symbol id="i-whatsapp" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8.2 8.2 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5c0-.1-.7-1.6-.9-2.2s-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.3 3.3 0 0 0-1 2.5 5.8 5.8 0 0 0 1.2 3.1 13.2 13.2 0 0 0 5.1 4.5c1.9.8 2.6.9 3.5.7a3 3 0 0 0 2-1.4 2.4 2.4 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.8L.1 24l6.4-1.7A11.8 11.8 0 0 0 12 23.7 11.8 11.8 0 0 0 20.4 3.6z"/></symbol>
+            <symbol id="i-cake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20M7 8v3M12 8v3M17 8v3M7 4h.01M12 4h.01M17 4h.01"/></symbol>
+            <symbol id="i-ruler" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M8 6h4M8 10h4M8 14h4M8 18h4"/><path d="m17 7 3-3 3 3M17 17l3 3 3-3M20 4v16"/></symbol>
+            <symbol id="i-scale" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 9a5 5 0 0 1 8 0M12 12l2-3"/></symbol>
+            <symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+            <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21.2l8.8-8.8a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+            <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+            <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+            <symbol id="i-brief" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></symbol>
+            <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+            <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6H22l-6.2 4.6 2.4 7.6L12 17.2l-6.2 4.6 2.4-7.6L2 9.6h7.6z"/></symbol>
+            <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></symbol>
+            <symbol id="i-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></symbol>
+            <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+            <symbol id="i-print" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></symbol>
+        </defs>
+    </svg>
 
-                    <div class="info-item">
-                        <div class="info-label">Contact</div>
-                        <div class="info-value">81403 63831</div>
-                        <a href="tel:+918140363831" class="call-button">Call Now</a>
-                    </div>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="wrap">
+            <a href="#top" class="brand">Ayush <span>Chanchad</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#career">Career</a></li>
+                <li><a href="#family">Family</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
 
-                    <div class="info-item">
-                        <div class="info-label">Email</div>
-                        <div class="info-value" style="word-break: break-all;">ayushchanchad8140@gmail.com</div>
-                    </div>
+    <!-- Hero -->
+    <header class="hero" id="top">
+        <div class="wrap">
+            <div class="hero-text">
+                <p class="eyebrow reveal">Biodata</p>
+                <h1 class="reveal d1">Ayush <em>Chanchad</em></h1>
+                <p class="tagline reveal d2">IT Project Manager from Ahmedabad &mdash; a family-oriented person who loves exploring new things and a good game of cricket.</p>
 
-                    <div class="info-item">
-                        <div class="info-label">Location</div>
-                        <div class="info-value">Ahmedabad, Gujarat</div>
-                    </div>
+                <div class="stats reveal d2">
+                    <div class="stat"><div class="stat-value" id="age">25</div><div class="stat-label">Years</div></div>
+                    <div class="stat"><div class="stat-value">6'0"</div><div class="stat-label">Height</div></div>
+                    <div class="stat"><div class="stat-value">B.Tech</div><div class="stat-label">Education</div></div>
+                    <div class="stat"><div class="stat-value">A'bad</div><div class="stat-label">City</div></div>
+                </div>
 
-                    <button class="gallery-button" onclick="openGallery()">View Gallery</button>
+                <div class="actions reveal d3">
+                    <a href="tel:+918140363831" class="btn btn-primary"><svg><use href="#i-phone"/></svg>Call Ayush</a>
+                    <a href="https://wa.me/918140363831" class="btn btn-whatsapp" target="_blank" rel="noopener"><svg><use href="#i-whatsapp"/></svg>WhatsApp</a>
+                    <a href="#gallery" class="btn btn-outline">View Photos</a>
                 </div>
             </div>
 
-            <!-- Content Section -->
-            <div class="content-section">
-                <!-- Personal Information -->
-                <div class="section">
-                    <h2 class="section-title">Personal Information</h2>
-                    <div class="detail-grid">
-                        <div class="detail-item">
-                            <div class="info-label">Date of Birth</div>
-                            <div class="info-value">31 October 2001</div>
-                        </div>
-                        <div class="detail-item">
-                            <div class="info-label">Height</div>
-                            <div class="info-value">6'0"</div>
-                        </div>
-                        <div class="detail-item">
-                            <div class="info-label">Weight</div>
-                            <div class="info-value">69 Kg</div>
-                        </div>
-                        <div class="detail-item">
-                            <div class="info-label">Education</div>
-                            <div class="info-value">B.Tech - Computer Engineering  </div>
-                        </div>
-                        <div class="detail-item">
-                            <div class="info-label">Hobbies</div>
-                            <div class="info-value">Exploring New Things, Playing Cricket</div>
-                        </div>
-                        <div class="detail-item">
-                            <div class="info-label">Village</div>
-                            <div class="info-value">Piyava, TA: Savar-Kundla, Dist: Amreli</div>
+            <div class="portrait reveal d1">
+                <div class="portrait-frame" data-index="0">
+                    <img src="https://raw.githubusercontent.com/thechanchad/Ayush-Bio/refs/heads/main/Gallery%201.PNG" alt="Ayush Chanchad in a grey suit" fetchpriority="high">
+                </div>
+                <div class="portrait-badge">
+                    <div class="dot"><svg><use href="#i-brief"/></svg></div>
+                    <div><b>Mindlink Infotech</b><small>IT PROJECT MANAGER</small></div>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-cue" aria-label="Scroll down"></a>
+    </header>
+
+    <main>
+        <!-- Personal -->
+        <section class="block" id="about">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <div class="kicker">About me</div>
+                    <h2>Personal Information</h2>
+                    <div class="ornament"><svg><use href="#i-star"/></svg></div>
+                </div>
+                <div class="grid grid-info">
+                    <div class="card reveal">
+                        <div class="card-icon"><svg><use href="#i-cake"/></svg></div>
+                        <div class="label">Date of Birth</div>
+                        <div class="value">31 October 2001</div>
+                    </div>
+                    <div class="card reveal d1">
+                        <div class="card-icon"><svg><use href="#i-ruler"/></svg></div>
+                        <div class="label">Height</div>
+                        <div class="value">6'0"</div>
+                    </div>
+                    <div class="card reveal d2">
+                        <div class="card-icon"><svg><use href="#i-scale"/></svg></div>
+                        <div class="label">Weight</div>
+                        <div class="value">75 Kg</div>
+                    </div>
+                    <div class="card reveal">
+                        <div class="card-icon"><svg><use href="#i-cap"/></svg></div>
+                        <div class="label">Education</div>
+                        <div class="value">B.Tech &ndash; Computer Engineering</div>
+                        <div class="note">Ahmedabad Institute of Technology &middot; GTU</div>
+                    </div>
+                    <div class="card reveal d1">
+                        <div class="card-icon"><svg><use href="#i-heart"/></svg></div>
+                        <div class="label">Hobbies</div>
+                        <div class="value">Exploring New Things, Playing Cricket</div>
+                    </div>
+                    <div class="card reveal d2">
+                        <div class="card-icon"><svg><use href="#i-pin"/></svg></div>
+                        <div class="label">Village</div>
+                        <div class="value">Piyava</div>
+                        <div class="note">TA: Savar-Kundla, Dist: Amreli</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Career -->
+        <section class="block" id="career">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <div class="kicker">Career</div>
+                    <h2>Professional Details</h2>
+                    <div class="ornament"><svg><use href="#i-star"/></svg></div>
+                </div>
+                <div class="career reveal">
+                    <div class="career-icon"><svg><use href="#i-brief"/></svg></div>
+                    <div>
+                        <div class="label">Occupation</div>
+                        <h3>IT Project Manager</h3>
+                        <p>ERP Technical Consultant &mdash; Mindlink Infotech</p>
+                        <div class="pill-row">
+                            <span class="pill">B.Tech Computer Engineering &middot; GTU</span>
+                            <span class="pill">ERP</span>
+                            <span class="pill">Ahmedabad</span>
                         </div>
                     </div>
                 </div>
+            </div>
+        </section>
 
-                <!-- Professional Information -->
-                <div class="section">
-                    <h2 class="section-title">Professional Details</h2>
-                    <div class="detail-item">
-                        <div class="info-label">Occupation</div>
-                        <div class="info-value">IT Project Manager</div>
-                        <div class="info-value" style="font-size: 1rem; color: var(--accent); margin-top: 5px;">
-                            ERP Technical Consultant - Mindlink Infotech
-                        </div>
+        <!-- Family -->
+        <section class="block" id="family">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <div class="kicker">Family</div>
+                    <h2>Family Details</h2>
+                    <div class="ornament"><svg><use href="#i-star"/></svg></div>
+                </div>
+                <div class="grid">
+                    <div class="card person reveal">
+                        <div class="avatar">VC</div>
+                        <div class="label">Father</div>
+                        <div class="value">Vinodbhai Ramanikbhai Chanchad</div>
+                        <div class="note">Businessman (Manufacturing Ladies Garment)</div>
+                        <a href="tel:+919725108094" class="btn btn-primary"><svg><use href="#i-phone"/></svg>Call Father</a>
+                    </div>
+                    <div class="card person reveal d1">
+                        <div class="avatar">VC</div>
+                        <div class="label">Mother</div>
+                        <div class="value">Varshaben Vinodbhai Chanchad</div>
+                        <div class="note">Homemaker</div>
+                        <a href="tel:+919408602136" class="btn btn-primary"><svg><use href="#i-phone"/></svg>Call Mother</a>
+                    </div>
+                    <div class="card person reveal d2">
+                        <div class="avatar">MC</div>
+                        <div class="label">Sister</div>
+                        <div class="value">Mili Vinodbhai Chanchad</div>
+                        <div class="note">Younger</div>
                     </div>
                 </div>
 
-                <!-- Family Details -->
-                <div class="section">
-                    <h2 class="section-title">Family Details</h2>
-                    <div class="detail-grid">
-                        <div class="detail-item">
-                            <div class="info-label">Father</div>
-                            <div class="info-value">Vinodbhai Ramanikbhai Chanchad</div>
-                            <div class="info-value" style="font-size: 1rem; color: var(--accent);">Business Man (Manufacturing Ladies Garment)</div>
-                            <a href="tel:+919725108094" class="call-button">Call Father</a>
-                        </div>
-                        <div class="detail-item">
-                            <div class="info-label">Mother</div>
-                            <div class="info-value">Varshaben Vinodbhai Chanchad</div>
-                            <div class="info-value" style="font-size: 1rem; color: var(--accent);">House Wife</div>
-                            <a href="tel:+919408602136" class="call-button">Call Mother</a>
-                        </div>
-                        <div class="detail-item">
-                            <div class="info-label">Sister</div>
-                            <div class="info-value">Mili Vinodbhai Chanchad</div>
-                            <div class="info-value" style="font-size: 1rem; color: var(--accent);">Younger</div>
-                        </div>
+                <h3 class="subhead reveal">Maternal Side (Mosal)</h3>
+                <div class="grid grid-2">
+                    <div class="card person reveal">
+                        <div class="avatar">MB</div>
+                        <div class="label">Maternal Uncle</div>
+                        <div class="value">Maheshbhai Bavchandbhai Bhanderi</div>
+                        <div class="note">UK &middot; Native: Ambardi, TA: Lathi, Dist: Amreli</div>
+                        <a href="https://wa.me/447466095109" class="btn btn-whatsapp" target="_blank" rel="noopener"><svg><use href="#i-whatsapp"/></svg>WhatsApp</a>
+                    </div>
+                    <div class="card person reveal d1">
+                        <div class="avatar">AB</div>
+                        <div class="label">Maternal Uncle</div>
+                        <div class="value">Ashokbhai Bavchandbhai Bhanderi</div>
+                        <div class="note">Ahmedabad &middot; Native: Ambardi, TA: Lathi, Dist: Amreli</div>
+                        <a href="tel:+919925706652" class="btn btn-primary"><svg><use href="#i-phone"/></svg>Call Maternal Uncle</a>
                     </div>
                 </div>
+            </div>
+        </section>
 
-                <!-- Maternal Details -->
-                <div class="section">
-                    <h2 class="section-title">Maternal Details</h2>
-                    <div class="detail-grid">
-                        <div class="detail-item">
-                            <div class="info-label">Maternal Uncle</div>
-                            <div class="info-value">Maheshbhai Bavchandbhai Bhanderi</div>
-                            <!-- <div class="info-value" style="font-size: 1rem; color: var(--accent);">Manufacturing ladies Garment</div> -->
-                             <div class="info-value" style="font-size: 1rem; color: var(--accent); margin-bottom: 5px;">UK (Native:= Ambardi, TA: Lathi, Dist: Amreli)</div>
-                            <a href="https://wa.me/+447466095109" class="call-button">Call Maternal Uncle</a>
-                        </div>
-                        <div class="detail-item">
-                            <div class="info-label">Maternal Uncle</div>
-                            <div class="info-value">Ashokbhai Bavchandbhai Bhanderi</div>
-                            <div class="info-value" style="font-size: 1rem; color: var(--accent); margin-bottom: 5px;">Ahmedabad (Native:= Ambardi, TA: Lathi, Dist: Amreli)</div>
-                            <a href="tel:+919925706652" class="call-button">Call Maternal Uncle</a>
-                        </div>
-                    </div>
+        <!-- Gallery -->
+        <section class="block" id="gallery">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <div class="kicker">Moments</div>
+                    <h2>Gallery</h2>
+                    <div class="ornament"><svg><use href="#i-star"/></svg></div>
                 </div>
+                <!-- To add a photo: copy a <figure>, change src/alt, and bump data-index.
+                     object-position moves the crop: lower % shows more of the top. -->
+                <div class="gallery">
+                    <figure class="photo reveal" data-index="1">
+                        <img src="https://raw.githubusercontent.com/thechanchad/Ayush-Bio/refs/heads/main/Gallery%203.png" alt="Ayush Chanchad smiling in a navy suit" loading="lazy" style="object-position: center 25%;">
+                        <figcaption>Formal</figcaption>
+                    </figure>
+                    <figure class="photo reveal d1" data-index="2">
+                        <img src="https://raw.githubusercontent.com/thechanchad/Ayush-Bio/refs/heads/main/Profile.jpg" alt="Ayush Chanchad in traditional attire" loading="lazy" style="object-position: center 15%;">
+                        <figcaption>Traditional</figcaption>
+                    </figure>
+                    <figure class="photo reveal d2" data-index="3">
+                        <img src="https://raw.githubusercontent.com/thechanchad/Ayush-Bio/refs/heads/main/Gallery%204.PNG" alt="Ayush Chanchad in a casual evening look" loading="lazy" style="object-position: center 20%;">
+                        <figcaption>Casual</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
 
-                <!-- Address -->
-                <div class="section">
-                    <h2 class="section-title">Address</h2>
-                    <div class="detail-item">
-                        <div class="info-value" style="font-size: 1.2rem; line-height: 1.8;">
+        <!-- Contact & Address -->
+        <section class="block" id="contact">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <div class="kicker">Get in touch</div>
+                    <h2>Contact &amp; Address</h2>
+                    <div class="ornament"><svg><use href="#i-star"/></svg></div>
+                </div>
+                <div class="address">
+                    <div class="card reveal">
+                        <div class="card-icon"><svg><use href="#i-phone"/></svg></div>
+                        <div class="label">Contact</div>
+                        <div class="value">+91 81403 63831</div>
+                        <div class="label" style="margin-top:18px">Email</div>
+                        <div class="value" style="word-break: break-all;">ayushchanchad8140@gmail.com</div>
+                        <a href="mailto:ayushchanchad8140@gmail.com" class="btn btn-outline"><svg><use href="#i-mail"/></svg>Send Email</a>
+                    </div>
+                    <div class="card reveal d1">
+                        <div class="card-icon"><svg><use href="#i-home"/></svg></div>
+                        <div class="label">Address</div>
+                        <div class="value">
                             A-11, Jivantwin Bunglows,<br>
                             near Sunrise Park, Jivanvadi, Nikol,<br>
                             Ahmedabad - 382350
                         </div>
+                        <a href="https://maps.app.goo.gl/EzN5Cnv8JWpJw6cv6" class="btn btn-outline" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Open in Maps</a>
                     </div>
                 </div>
+                <div class="actions reveal" style="justify-content:center; margin-top:34px;">
+                    <button class="btn btn-outline" onclick="window.print()"><svg><use href="#i-print"/></svg>Save as PDF / Print</button>
+                </div>
             </div>
-        </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="sign">Thank you for visiting</div>
+        <div>Ayush Chanchad &middot; Ahmedabad, Gujarat</div>
+    </footer>
+
+    <!-- Floating contact bar (phones) -->
+    <div class="quick-bar">
+        <a href="tel:+918140363831" class="btn btn-primary"><svg><use href="#i-phone"/></svg>Call</a>
+        <a href="https://wa.me/918140363831" class="btn btn-whatsapp" target="_blank" rel="noopener"><svg><use href="#i-whatsapp"/></svg>WhatsApp</a>
     </div>
 
-    <!-- Gallery Modal -->
-    <div class="modal" id="galleryModal">
-        <div class="close-modal" onclick="closeGallery()">&times;</div>
-        <div class="modal-content">
-            <div class="gallery-grid">
-                <!-- Placeholder images - replace with actual images -->
-                <div class="gallery-item">
-                    <div class="gallery-placeholder">
-                        <!-- <div class="gallery-placeholder-icon">📸</div> -->
-                         <img src="https://raw.githubusercontent.com/thechanchad/Ayush-Bio/refs/heads/main/Profile.jpg" alt="Family Photo 1">
-                        <!-- <div>Family Photo 1</div> -->
-                    </div>
-                </div>
-                <div class="gallery-item">
-                    <div class="gallery-placeholder">
-                        <!-- <div class="gallery-placeholder-icon">📸</div> -->
-                        <img src="https://raw.githubusercontent.com/thechanchad/Ayush-Bio/refs/heads/main/Gallery%203.jpeg" alt="Family Photo 2">
-                        <!-- <div>Family Photo 2</div> -->
-                    </div>
-                </div>
-                <!-- Add more gallery items as needed -->
-                <!-- To add actual images, replace the placeholder div with:
-                <div class="gallery-item">
-                    <img src="your-image.jpg" alt="Description">
-                </div>
-                -->
-            </div>
-        </div>
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+        <button class="lb-btn lb-close" aria-label="Close"><svg><use href="#i-x"/></svg></button>
+        <button class="lb-btn lb-prev" aria-label="Previous photo"><svg><use href="#i-left"/></svg></button>
+        <img id="lbImage" src="" alt="">
+        <button class="lb-btn lb-next" aria-label="Next photo"><svg><use href="#i-right"/></svg></button>
+        <div class="lb-count" id="lbCount"></div>
     </div>
 
     <script>
-        function openGallery() {
-            const modal = document.getElementById('galleryModal');
-            modal.classList.add('active');
+        /* Age from date of birth, so it never goes out of date */
+        (function () {
+            const dob = new Date(2001, 9, 31);
+            const now = new Date();
+            let age = now.getFullYear() - dob.getFullYear();
+            const birthdayPassed = now.getMonth() > 9 || (now.getMonth() === 9 && now.getDate() >= 31);
+            if (!birthdayPassed) age--;
+            document.getElementById('age').textContent = age;
+        })();
+
+        /* Nav background after scrolling */
+        const nav = document.getElementById('nav');
+        const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 30);
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+
+        /* Reveal elements as they scroll into view */
+        const revealEls = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+            const io = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('in');
+                        io.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+            revealEls.forEach(el => io.observe(el));
+        } else {
+            revealEls.forEach(el => el.classList.add('in'));
+        }
+
+        /* Lightbox with previous / next, keyboard and swipe */
+        const sources = Array.from(document.querySelectorAll('[data-index]'))
+            .sort((a, b) => a.dataset.index - b.dataset.index)
+            .map(el => el.querySelector('img'));
+        const lightbox = document.getElementById('lightbox');
+        const lbImage = document.getElementById('lbImage');
+        const lbCount = document.getElementById('lbCount');
+        let current = 0;
+
+        function show(i) {
+            current = (i + sources.length) % sources.length;
+            lbImage.src = sources[current].src;
+            lbImage.alt = sources[current].alt;
+            lbCount.textContent = (current + 1) + ' / ' + sources.length;
+        }
+        function openLightbox(i) {
+            show(i);
+            lightbox.classList.add('open');
             document.body.style.overflow = 'hidden';
         }
-
-        function closeGallery() {
-            const modal = document.getElementById('galleryModal');
-            modal.classList.remove('active');
-            document.body.style.overflow = 'auto';
+        function closeLightbox() {
+            lightbox.classList.remove('open');
+            document.body.style.overflow = '';
         }
 
-        // Close modal when clicking outside the gallery
-        document.getElementById('galleryModal').addEventListener('click', function(e) {
-            if (e.target === this) {
-                closeGallery();
-            }
+        document.querySelectorAll('[data-index]').forEach(el => {
+            el.addEventListener('click', () => openLightbox(Number(el.dataset.index)));
+        });
+        lightbox.querySelector('.lb-close').addEventListener('click', closeLightbox);
+        lightbox.querySelector('.lb-prev').addEventListener('click', e => { e.stopPropagation(); show(current - 1); });
+        lightbox.querySelector('.lb-next').addEventListener('click', e => { e.stopPropagation(); show(current + 1); });
+        lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+
+        document.addEventListener('keydown', e => {
+            if (!lightbox.classList.contains('open')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowLeft') show(current - 1);
+            if (e.key === 'ArrowRight') show(current + 1);
         });
 
-        // Close modal with Escape key
-        document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape') {
-                closeGallery();
-            }
+        let touchX = null;
+        lightbox.addEventListener('touchstart', e => { touchX = e.touches[0].clientX; }, { passive: true });
+        lightbox.addEventListener('touchend', e => {
+            if (touchX === null) return;
+            const dx = e.changedTouches[0].clientX - touchX;
+            if (Math.abs(dx) > 50) show(current + (dx < 0 ? 1 : -1));
+            touchX = null;
         });
-            /* Open image in fullscreen */
-    function openImageViewer(src) {
-        const viewer = document.getElementById('imageViewer');
-        document.getElementById('viewerImage').src = src;
-        viewer.classList.add('active');
-        document.body.style.overflow = 'hidden';
-    }
-
-    /* Close fullscreen image */
-    function closeImageViewer() {
-        const viewer = document.getElementById('imageViewer');
-        viewer.classList.remove('active');
-        document.body.style.overflow = 'auto';
-    }
-
-    /* Attach click event to ALL images */
-   document.querySelectorAll('img').forEach(img => {
-    img.addEventListener('click', function (e) {
-        e.stopPropagation();
-        openImageViewer(this.src);
-    });
-});
-    /* Close when clicking outside image */
-    document.getElementById('imageViewer').addEventListener('click', function (e) {
-        if (e.target === this) closeImageViewer();
-    });
-
-    /* Close with ESC key */
-    document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape') closeImageViewer();
-    });
     </script>
-
-    <!-- Fullscreen Image Viewer -->
-<div class="modal" id="imageViewer">
-    <div class="close-modal" onclick="closeImageViewer()">&times;</div>
-    <div class="modal-content">
-        <img id="viewerImage" src="" alt="Full View"
-             style="max-width:90vw; max-height:90vh; object-fit:contain;">
-    </div>
-</div>
-
 </body>
 </html>
